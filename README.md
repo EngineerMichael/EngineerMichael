@@ -72,7 +72,7 @@ A full-stack web application built with React and Node.js, featuring user authen
 A collection of scripts and configurations to automate CI/CD pipelines, infrastructure provisioning, and monitoring.
 Engineering Professional | Enterprise Applications | PLM | Configuration Management | Embedded Systems
 
-###⌬ Professional Overview
+### ⌬ Professional Overview
 
 Engineering professional with previous industry experience at GE Aerospace and an interdisciplinary technical background spanning computer science, electrical and computer engineering, electronics, and software development.
 
@@ -88,15 +88,15 @@ I am continuing my undergraduate studies in Computer Science and Electrical & Co
 
 - **Product Data Management (PDM)**
 
-Siemens Teamcenter and PTC Windchill exploration
+- **Siemens Teamcenter and PTC Windchill exploration**
 
-Enterprise application architecture
+- **Enterprise application architecture**
 
-Engineering data management and traceability
+- **Engineering data management and traceability**
 
-ERP, CAD and MES integration concepts
+- **ERP, CAD and MES integration concepts**
 
-Digital engineering and digital thread architecture
+- **Digital engineering and digital thread architecture**
 
 Engineering workflow automation
 
