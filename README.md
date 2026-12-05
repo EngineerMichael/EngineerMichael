@@ -80,13 +80,13 @@ My technical interests focus on the intersection of enterprise engineering appli
 
 I am continuing my undergraduate studies in Computer Science and Electrical & Computer Engineering while expanding my technical portfolio through independent engineering projects, software development, systems integration, and applied research.
 
-###⌬ Engineering Focus
+### ⌬ Engineering Focus
 
-Enterprise Application Engineering & PLM
+- **Enterprise Application Engineering & PLM**
 
-Product Lifecycle Management (PLM)
+- **Product Lifecycle Management (PLM)**
 
-Product Data Management (PDM)
+- **Product Data Management (PDM)**
 
 Siemens Teamcenter and PTC Windchill exploration
 
@@ -150,7 +150,7 @@ Software Development Life Cycle (SDLC)
 
 Enterprise systems integration
 
-###⌬ Technical Languages & Technologies
+### ⌬ Technical Languages & Technologies
 
 Discipline
 
@@ -188,7 +188,7 @@ Engineering Tools
 
 ModelSim, Altera, MATLAB, Git, Postman
 
-###⌬ Selected Engineering Projects
+### ⌬ Selected Engineering Projects
 
 Digital Signal Processing & RC Filter Simulation
 
@@ -214,7 +214,7 @@ Android ATM Application Simulation
 
 Java-based Android application demonstrating transaction workflows and application logic.
 
-###⌬ Current Technical Development
+### ⌬ Current Technical Development
 
 Enterprise PLM and PDM architecture
 
@@ -228,23 +228,11 @@ Automated software verification and deployment
 
 Generative AI applications in engineering environments
 
-###⌬ Professional Interests
+### ⌬ Professional Interests
 
 Aerospace & Aviation • Digital Engineering • Enterprise Applications • Product Lifecycle Management • Configuration Management • Embedded Software • Robotics • Industrial Automation
 
-###⌬ Professional Networks
-
-LinkedIn
-
-GitHub
-
-LeetCode
-
-Postman API Network
-
-Stack Overflow
-
-Upwork
+### ⌬ Professional Networks
 
 Engineering. Integration. Innovation.
 
