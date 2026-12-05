@@ -70,7 +70,7 @@ A full-stack web application built with React and Node.js, featuring user authen
 
 ### [Project 2: DevOps Automation](https://github.com/EngineerMichael/Project-2-DevOps-Automation)
 A collection of scripts and configurations to automate CI/CD pipelines, infrastructure provisioning, and monitoring.
-Engineering Professional | Enterprise Applications | PLM | Configuration Management | Embedded Systems
+### ⌬ Engineering Professional | Enterprise Applications | PLM | Configuration Management | Embedded Systems
 
 ### ⌬ Professional Overview
 
