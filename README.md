@@ -70,7 +70,185 @@ A full-stack web application built with React and Node.js, featuring user authen
 
 ### [Project 2: DevOps Automation](https://github.com/EngineerMichael/Project-2-DevOps-Automation)
 A collection of scripts and configurations to automate CI/CD pipelines, infrastructure provisioning, and monitoring.
+Engineering Professional | Enterprise Applications | PLM | Configuration Management | Embedded Systems
 
+⌬ Professional Overview
+
+Engineering professional with previous industry experience at GE Aerospace and an interdisciplinary technical background spanning computer science, electrical and computer engineering, electronics, and software development.
+
+My technical interests focus on the intersection of enterprise engineering applications, product lifecycle management, software configuration management, embedded systems, and digital engineering infrastructure.
+
+I am continuing my undergraduate studies in Computer Science and Electrical & Computer Engineering while expanding my technical portfolio through independent engineering projects, software development, systems integration, and applied research.
+
+⌬ Engineering Focus
+
+Enterprise Application Engineering & PLM
+
+Product Lifecycle Management (PLM)
+
+Product Data Management (PDM)
+
+Siemens Teamcenter and PTC Windchill exploration
+
+Enterprise application architecture
+
+Engineering data management and traceability
+
+ERP, CAD and MES integration concepts
+
+Digital engineering and digital thread architecture
+
+Engineering workflow automation
+
+Software Configuration Management
+
+Software version control and Git workflows
+
+Engineering change management
+
+Configuration identification and baselines
+
+Configuration Control Boards (CCBs)
+
+Engineering documentation and release processes
+
+CI/CD and automated verification
+
+Aerospace quality and regulatory compliance concepts
+
+Embedded Systems & Computer Engineering
+
+Embedded C and C++
+
+Microcontroller architecture
+
+Digital logic and VHDL
+
+FPGA simulation and verification
+
+Linux and real-time operating systems
+
+Hardware-software integration
+
+Robotics and automation
+
+Digital signal processing
+
+Enterprise Software & Infrastructure
+
+Backend application development
+
+REST APIs and GraphQL
+
+Relational and non-relational databases
+
+AWS cloud infrastructure
+
+Docker and Kubernetes
+
+Software Development Life Cycle (SDLC)
+
+Enterprise systems integration
+
+⌬ Technical Languages & Technologies
+
+Discipline
+
+Technologies
+
+Programming
+
+C, C++, Java, Python, C#, JavaScript
+
+Hardware Description
+
+VHDL
+
+Scientific Computing
+
+MATLAB
+
+Application Development
+
+Kotlin, Swift, HTML
+
+Frameworks
+
+React, Node.js, Vue.js, Flutter
+
+Cloud & DevOps
+
+AWS, Docker, Kubernetes, GitHub Actions
+
+Data Management
+
+MySQL, NoSQL, REST APIs, GraphQL
+
+Engineering Tools
+
+ModelSim, Altera, MATLAB, Git, Postman
+
+⌬ Selected Engineering Projects
+
+Digital Signal Processing & RC Filter Simulation
+
+MATLAB-based signal analysis involving Fourier transforms, frequency-domain analysis, audio processing and electronic filter simulation.
+
+Robotic Arm Engineering & Automation
+
+Exploration of robotic automation, 3D-printed robotic systems, and source-code revision using C and JavaScript.
+
+Digital Electronics & FPGA Simulation
+
+Design and simulation of synchronous counters and digital electronic systems using VHDL and ModelSim-Altera.
+
+CPU Scheduling & Operating Systems
+
+Python-based implementation of Round Robin CPU scheduling and operating system resource-management concepts.
+
+Computer Architecture & Digital Logic
+
+Computer architecture simulations involving arithmetic logic units, registers, microcontrollers and digital logic circuits.
+
+Android ATM Application Simulation
+
+Java-based Android application demonstrating transaction workflows and application logic.
+
+⌬ Current Technical Development
+
+Enterprise PLM and PDM architecture
+
+Engineering configuration management systems
+
+Embedded Linux and RTOS development
+
+Enterprise API integration
+
+Automated software verification and deployment
+
+Generative AI applications in engineering environments
+
+⌬ Professional Interests
+
+Aerospace & Aviation • Digital Engineering • Enterprise Applications • Product Lifecycle Management • Configuration Management • Embedded Software • Robotics • Industrial Automation
+
+⌬ Professional Networks
+
+LinkedIn
+
+GitHub
+
+LeetCode
+
+Postman API Network
+
+Stack Overflow
+
+Upwork
+
+Engineering. Integration. Innovation.
+
+Thank you for exploring my technical portfolio. I welcome opportunities for professional collaboration, engineering research, and open-source development.
 ## Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/michael-k-30a548a9/)
