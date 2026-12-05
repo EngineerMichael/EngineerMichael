@@ -9,7 +9,7 @@
 
 ![image](https://github.com/user-attachments/assets/73d59f2e-e87a-40ae-98bc-59a1e3fda0df)
 
-🧠 Undergraduate B.Sc.Computer Science - Undergraduate B.Sc.Electrical & Computer Engineering
+🧠 Undergraduate B.Sc.Computer Science - Undergraduate B.Sc.Electrical & Computer Engineering (On-Going EU Transfer Senior)
 
 🤔 Studying, exploring, and working on codes
 
